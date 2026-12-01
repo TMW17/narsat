@@ -126,7 +126,7 @@ services:
   # S3-compatible object storage for the lakehouse (Apache-2.0). The admin credentials
   # come from the environment; anonymous access is refused.
   seaweedfs:
-    image: chrislusf/seaweedfs:4.53
+    image: chrislusf/seaweedfs:4.55
     command: >-
       server -dir=/data -ip=seaweedfs -ip.bind=0.0.0.0
       -s3 -s3.port=8333 -volume.max=50 -master.volumeSizeLimitMB=1024
